@@ -8,8 +8,8 @@ List of nikkei 225 historical constituents from 2026/10/23 to present. CSV forma
 **'nasdaq_100_historical_components.csv'**  contains historical nikkei 225 index membership from 2026 til present. Output from **'nikkei225.py'**
 
 ## Latest Changes
-Nikkei 225 Constituents Auto Renew at **2026-12-23 04:24:19**
+Nikkei 225 Constituents Auto Renew at **2026-12-23 18:32:19**
 
 | date       | added_tickers            | removed_tickers          |
 |:-----------|:-------------------------|:-------------------------|
-| 2026-11-02 | ['9697', '6525', '5016'] | ['4902', '7004', '543A'] |
+| 2026-11-02 | ['9697', '5016', '6525'] | ['543A', '7004', '4902'] |
